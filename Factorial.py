@@ -1,6 +1,5 @@
 #All Mathematical Functions
 from math import *
-from PythonProjects.truegames.calc5.use_calculator import rcosh
 def fact(n):
     if n == 0 or n == 1:
         return 1
@@ -68,6 +67,4 @@ def percent():
     print(f'The percentage is: {percent}%')
 
 def hyperbolic_cosine():
-    rcosh()
-
-hyperbolic_cosine()
+    pass
